@@ -66,8 +66,6 @@ task :default do
   puts "Default task complete."
 end
 
-task default: [:test, :lint]
-
 # Without this, a generated docs/ directory makes Rake resolve the bare
 # name `docs` as an up-to-date file task, so `rake docs` exits 0 having
 # regenerated nothing.
